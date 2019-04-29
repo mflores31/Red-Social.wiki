@@ -15,3 +15,5 @@ Yo como usuario, quiero poder leer lo que escriben mis amigos para poder saber q
 ### Ejemplo de Funcionamiento:
 
 Agregar de 1 a 3 imagenes que muestren el funcionamiento de la historia de usuario. No olviden agregar texto explicando las imagenes.
+
+[Pagina Principal](Home)
