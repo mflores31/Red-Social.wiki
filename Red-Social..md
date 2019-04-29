@@ -1,4 +1,5 @@
-### Proyecto: Red Social
+## Proyecto: 
+Red Social
 
 ## Objetivo.
 Ejemplo de Historias de Usuario, tareas, y otros items usados en Scrum.
@@ -10,8 +11,8 @@ Ejemplo de Historias de Usuario, tareas, y otros items usados en Scrum.
 2. Alumno 2
 3. Alumno 3
 
-### Materia: 
+## Materia: 
 Gestion de Proyectos de Software.
 
-### Profesor: 
+## Profesor: 
 Josue Miguel Flores Parra.
