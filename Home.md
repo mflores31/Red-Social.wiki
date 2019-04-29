@@ -5,7 +5,7 @@ Ejemplo de Historias de Usuario, tareas, y otros items usados en Scrum.
 
 ## Historias de Usuario:
 
-[[ HU 1 Escribir Pensamientos]]
+[[ HU 1 Escribir Pensamientos.]]
 [[ HU 2 Leer Pensamientos Amigos]]
 
 ## Integrantes:
